@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+  <title>Ejemplo con CSS externo</title>
+  <!-- Enlazamos el archivo de estilos -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Bienvenido a mi página</h1>
+    <nav><nav class="navbar">
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="menu" id="menu">
+      <ul>
+        <img src="cafeteria..jpeg"></img>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Sobre mí</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+    <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>La Cafetería Belliny es un emprendimiento ubicado en la localidad de Usaquén, cerca de la Universidad El Bosque, en Bogotá – Colombia. Su propósito es ofrecer un espacio moderno, acogedor y con identidad juvenil, pensado para estudiantes, profesionales y residentes del sector.</p>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <p>La Cafetería Belliny proyecta consolidarse en Usaquén como un espacio moderno y acogedor, ofreciendo café de especialidad, repostería artesanal y un ambiente ideal para estudiantes y profesionales. Sus proyectos se enfocan en fidelizar clientes con experiencias únicas, innovar en el menú con opciones saludables y sostenibles, fortalecer la presencia digital y, a mediano plazo, expandirse con nuevas sedes y productos de marca propia.</p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>📍 Dirección: Usaquén, cerca de la Universidad El Bosque – Bogotá, Colombia
+📞 Teléfono/WhatsApp: +57 3238904656 <a href="mailto:correo@ejemplo.com">📧 Correo: cafeteriabelliny@gmail.com</a>.</p>
+    </section>
+  </main>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿porque se creo belliny?</h2>
+      <p>La Cafetería Belliny se creó con el propósito de ofrecer un espacio diferente en Usaquén, donde estudiantes, profesionales y vecinos encuentren un lugar moderno, acogedor y de calidad para disfrutar del café colombiano. Nació con la visión de combinar tradición y estilo contemporáneo, impulsando el consumo de café especial, apoyando a productores locales y brindando una experiencia única que va más allá de una bebida: un punto de encuentro para compartir, estudiar y vivir momentos especiales.</p>
+    </section>
+
+    <section>
+      <h2>¿mision y vision?</h2>
+      <p>Misión: Ofrecer café de especialidad y productos de calidad en un ambiente moderno y acogedor, creando experiencias únicas para nuestros clientes.
+
+Visión: Ser la cafetería preferida de Usaquén y expandir la marca Belliny como referente de innovación y excelencia en el café.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© MI CAFETERIA</p>
+  </footer>
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
